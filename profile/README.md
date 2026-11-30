@@ -33,7 +33,7 @@ BenuaTech-Core собирает мобильные приложения, ИИ-с
 
 <p align="center">
   <a href="https://github.com/Thebenua/ai-agent-orchestrator">
-    <img src="assets/orchestrator-hero.png" width="100%" alt="AI Agent Orchestrator — асинхронный каркас для автономных ИИ-агентов">
+    <img src="assets/orchestrator-hero.png?v=2" width="100%" alt="AI Agent Orchestrator — асинхронный каркас для автономных ИИ-агентов">
   </a>
 </p>
 
