@@ -27,28 +27,31 @@ BenuaTech-Core собирает мобильные приложения, ИИ-с
 
 <br>
 
-<table>
-  <tr>
-    <td width="96" valign="top">
-      <img src="assets/glyph-orchestrator.png" width="72" alt="">
-    </td>
-    <td valign="top">
-      <h3>02 · AI Agent Orchestrator</h3>
-      <p>Асинхронный каркас для автономных ИИ-агентов: изолированный слой системных промптов, любой OpenAI-совместимый провайдер, повторные попытки при сбоях сети, конфигурация через окружение и офлайн-тесты в CI.</p>
-      <p><code>Python</code> <code>asyncio</code> <code>OpenAI SDK</code> <code>Docker</code> — <a href="https://github.com/Thebenua/ai-agent-orchestrator">Репозиторий →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="96" valign="top">
-      <img src="assets/glyph-bot.png" width="72" alt="">
-    </td>
-    <td valign="top">
-      <h3>03 · Telegram Bot Template</h3>
-      <p>Боевой шаблон бота на aiogram 3: PostgreSQL, SQLAlchemy, Redis, антифлуд, обработка ошибок, Docker от непривилегированного пользователя и CI с тестами. То, с чего начинается каждый новый бот.</p>
-      <p><code>Python</code> <code>aiogram 3</code> <code>PostgreSQL</code> <code>Redis</code> — <a href="https://github.com/Thebenua/aiogram3-bot-template">Репозиторий →</a></p>
-    </td>
-  </tr>
-</table>
+### 02 · AI Agent Orchestrator
+
+**Асинхронный каркас для автономных ИИ-агентов.** Изолированный слой системных промптов, любой OpenAI-совместимый провайдер, повторные попытки с экспоненциальной задержкой при сбоях сети и конфигурация через окружение. CLI, Docker от непривилегированного пользователя и офлайн-тесты в CI.
+
+<p align="center">
+  <a href="https://github.com/Thebenua/ai-agent-orchestrator">
+    <img src="assets/orchestrator-hero.png" width="100%" alt="AI Agent Orchestrator — асинхронный каркас для автономных ИИ-агентов">
+  </a>
+</p>
+
+`Python` `asyncio` `OpenAI SDK` `Docker` — [Репозиторий →](https://github.com/Thebenua/ai-agent-orchestrator)
+
+<br>
+
+### 03 · Telegram Bot Template
+
+**Стартовый шаблон Telegram-бота на aiogram 3.** `/start`, `/help` и `/status` из коробки, меню команд, антифлуд, глобальный обработчик ошибок и логирование апдейтов. Тесты на моках без обращений к Telegram, Docker от непривилегированного пользователя и CI на Python 3.11 и 3.12.
+
+<p align="center">
+  <a href="https://github.com/Thebenua/aiogram3-bot-template">
+    <img src="assets/bot-hero.png" width="100%" alt="Telegram Bot Template — стартовый шаблон бота на aiogram 3">
+  </a>
+</p>
+
+`Python` `aiogram 3` `Docker` `CI` — [Репозиторий →](https://github.com/Thebenua/aiogram3-bot-template)
 
 ---
 
