@@ -47,7 +47,7 @@ BenuaTech-Core собирает мобильные приложения, ИИ-с
 
 <p align="center">
   <a href="https://github.com/Thebenua/aiogram3-bot-template">
-    <img src="assets/bot-hero.png" width="100%" alt="Telegram Bot Template — стартовый шаблон бота на aiogram 3">
+    <img src="assets/bot-hero.png?v=2" width="100%" alt="Telegram Bot Template — стартовый шаблон бота на aiogram 3">
   </a>
 </p>
 
