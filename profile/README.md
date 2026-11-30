@@ -1,11 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png?v=2">
-  <img src="assets/banner-light.png?v=2" alt="BenuaTech-Core — мобильные приложения, ИИ-системы и инфраструктура" width="100%">
-</picture>
-
 <br>
 
 **Инженерная команда. Продукт целиком — от дизайн-системы до релиза.**
